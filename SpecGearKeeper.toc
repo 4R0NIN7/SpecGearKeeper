@@ -1,0 +1,8 @@
+## Interface: 120000, 120001, 120005, 120007, 120100, 120105, 120107, 120200
+## Title: Spec Gear Keeper
+## Notes: Remembers which equipment set is assigned to which specialization and restores it on every login.
+## Author: 4R0NIN7
+## Version: 1.0.0
+## SavedVariablesPerCharacter: SpecGearKeeperDB
+
+SpecGearKeeper.lua
